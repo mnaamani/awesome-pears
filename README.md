@@ -1,22 +1,33 @@
 # Awesome Pears 🍐 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated directory of GitHub projects building on the [Pear](https://pears.com) runtime and [Bare](https://github.com/holepunchto/bare) — the peer-to-peer application platform by [Holepunch](https://github.com/holepunchto).
+> An un-official curated directory of GitHub projects building on the [Pear](https://pears.com) runtime and [Bare](https://github.com/holepunchto/bare) — the peer-to-peer application platform by [Holepunch](https://github.com/holepunchto).
 
 **Pear** is an installable P2P runtime, development & deployment platform. Build, share, and extend unstoppable, zero-infrastructure apps for desktop, terminal, and mobile. **Bare** is the small, modular JavaScript runtime underneath it — designed for embedding and for running the same code on desktop and mobile.
 
-📚 Official docs: [docs.pears.com](https://docs.pears.com/)
+📚 Official 
+- Docs: [docs.pears.com](https://docs.pears.com/)
+- [Showcases](https://pears.com/?section=showcases)
 
 ## Contents
 
+- [Apps Built on Pear](#apps-built-on-pear)
 - [Core Runtime](#core-runtime)
 - [Building Blocks (Hyper* stack)](#building-blocks-hyper-stack)
 - [Bare Modules](#bare-modules)
 - [Native Embedding](#native-embedding)
-- [Apps Built on Pear](#apps-built-on-pear)
 - [Developer Tools & Utilities](#developer-tools--utilities)
 - [Examples, Templates & Learning](#examples-templates--learning)
 - [Community Projects](#community-projects)
 - [Resources](#resources)
+
+## Apps Built on Pear
+
+- [Keet](https://keet.io) - Peer-to-peer chat and video calls, by Holepunch. The flagship Pear app (desktop and mobile). *(closed source)*
+- [hypershell](https://github.com/holepunchto/hypershell) - Spawn shells anywhere. Fully peer-to-peer, authenticated, and end-to-end encrypted.
+- [hyperbeam](https://github.com/holepunchto/hyperbeam) - A 1-1 end-to-end encrypted internet pipe powered by Hyperswarm.
+- [hyperssh](https://github.com/holepunchto/hyperssh) - Run SSH over Hyperswarm.
+- [pear-radio](https://github.com/holepunchto/pear-radio) - Peer-to-peer music streamer.
+- [netpaste](https://github.com/holepunchto/netpaste) - Copy and paste over the DHT.
 
 ## Core Runtime
 
@@ -94,15 +105,6 @@ Low-level engines and glue for embedding JavaScript anywhere.
 - [libpearsync](https://github.com/holepunchto/libpearsync) - Simple message passing between a libuv thread and something else.
 - [bare-android](https://github.com/holepunchto/bare-android) - Example of embedding Bare in an Android application.
 - [bare-ios](https://github.com/holepunchto/bare-ios) - Example of embedding Bare in an iOS application.
-
-## Apps Built on Pear
-
-- [Keet](https://keet.io) - Peer-to-peer chat and video calls, by Holepunch. The flagship Pear app (desktop and mobile). *(closed source)*
-- [hypershell](https://github.com/holepunchto/hypershell) - Spawn shells anywhere. Fully peer-to-peer, authenticated, and end-to-end encrypted.
-- [hyperbeam](https://github.com/holepunchto/hyperbeam) - A 1-1 end-to-end encrypted internet pipe powered by Hyperswarm.
-- [hyperssh](https://github.com/holepunchto/hyperssh) - Run SSH over Hyperswarm.
-- [pear-radio](https://github.com/holepunchto/pear-radio) - Peer-to-peer music streamer.
-- [netpaste](https://github.com/holepunchto/netpaste) - Copy and paste over the DHT.
 
 ## Developer Tools & Utilities
 
