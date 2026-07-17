@@ -17,11 +17,11 @@
 
 - [Community Projects and apps](#community-projects-and-apps)
 - [Core Runtime](#core-runtime)
+- [Examples, Templates & Learning](#examples-templates--learning)
 - [Building Blocks (Hyper* stack)](#building-blocks-hyper-stack)
 - [Bare Modules](#bare-modules)
 - [Native Embedding](#native-embedding)
 - [Developer Tools & Utilities](#developer-tools--utilities)
-- [Examples, Templates & Learning](#examples-templates--learning)
 
 ## Community Projects and apps
 
@@ -35,7 +35,7 @@ Projects from the wider ecosystem. Add yours via PR!
 - [pear-up](https://github.com/BobbyNooby/pear-up) - A simple P2P Omegle clone running on Pear (Talk to strangers)
 - [pearpaste](https://github.com/bigdestiny2/pearpaste) - End-to-end encrypted note and clipboard sync over Pear/Holepunch.
 - [swarmnero](https://github.com/grahamonero/swarmnero_pub) - P2P social site with XMR support built with Pear and Holepunch.
-- [BareOS](https://bare-os.live/) - 
+- [BareOS](https://git.ssh.surf/snxraven/bare-operating-system) - Bare OS is a P2P-first system image: the operating tree lives on a Hyperdrive replicated over Hyperswarm and Protomux, not a single HTTP mirror
 - [PearDoc](https://peardock.boats/) - PearDock is a peer-to-peer ops console for Docker on HyperDHT. Connect with a public key, then run containers, stacks, terminals, and tunnels over Noise-encrypted RPC.
 - [PearDrop](https://github.com/peardrive/Peardrop) - Simple elegent P2P file sharing
 - [PearBrowser](https://github.com/bigdestiny2/pearbrowser-desktop) - A local-first peer-to-peer browser, app store, search engine, naming layer, Nostr bridge, and site publisher for macOS, Windows, and Linux, built on the Pear Runtime.
@@ -58,6 +58,14 @@ Recent commit older than 1 year
 - [bare](https://github.com/holepunchto/bare) - Small and modular JavaScript runtime for desktop and mobile.
 - [bare-runtime](https://github.com/holepunchto/bare-runtime) - Prebuilt Bare binaries for macOS, iOS, Linux, Android, and Windows.
 - [bare-kit](https://github.com/holepunchto/bare-kit) - Bare for native application development (iOS/Android).
+- [pear-install](https://github.com/holepunchto/pear-install) - Install Pear and Pear Applications
+
+## Examples, Templates & Learning
+
+- [pear-docs](https://github.com/holepunchto/pear-docs) - Source of the official Pear documentation.
+- [hello-pear-electron](https://github.com/holepunchto/hello-pear-electron) - Embedding the Pear runtime into an Electron desktop app with P2P updates.
+- [hello-pear-bare](https://github.com/holepunchto/hello-pear-bare) - Pear Hello World for Standalone Bare Processes with pear-runtime worker
+- [examples](https://github.com/holepunchto/pear-docs/tree/published/examples) - Examples of basic flows for modules in the Holepunch ecosystem.
 
 ## Building Blocks (Hyper* stack)
 
@@ -123,9 +131,9 @@ Low-level engines and glue for embedding JavaScript anywhere.
 - [libjs](https://github.com/holepunchto/libjs) - Simple, ABI-stable C bindings to V8 built on libuv.
 - [libqjs](https://github.com/holepunchto/libqjs) - ABI-compatible replacement for libjs built on QuickJS.
 - [libjsc](https://github.com/holepunchto/libjsc) - ABI-compatible replacement for libjs built on JavaScriptCore.
-- [libpearsync](https://github.com/holepunchto/libpearsync) - Simple message passing between a libuv thread and something else.
 - [bare-android](https://github.com/holepunchto/bare-android) - Example of embedding Bare in an Android application.
 - [bare-ios](https://github.com/holepunchto/bare-ios) - Example of embedding Bare in an iOS application.
+- [TiBareKit](https://github.com/mbender74/TiBareKit) - A Titanium Mobile SDK module that wraps the bare-kit runtime.
 
 ## Developer Tools & Utilities
 
@@ -140,19 +148,6 @@ Low-level engines and glue for embedding JavaScript anywhere.
 - [slab-hunter](https://github.com/holepunchto/slab-hunter) - Hunt for Buffer slabs indicative of a memory leak.
 - [mininet](https://github.com/holepunchto/mininet) - Spin up and interact with virtual networks using Mininet and Node.js.
 - [git-remote-punch-transport](https://github.com/holepunchto/git-remote-punch-transport) - Git remote helper for Hyperswarm transport.
-
-## Examples, Templates & Learning
-
-- [pear-docs](https://github.com/holepunchto/pear-docs) - Source of the official Pear documentation.
-- [examples](https://github.com/holepunchto/examples) - Examples of basic flows for modules in the Holepunch ecosystem.
-- [pear-workshop](https://github.com/holepunchto/pear-workshop) - Official Pear workshop.
-- [hello-pear-electron](https://github.com/holepunchto/hello-pear-electron) - Embedding the Pear runtime into an Electron desktop app with P2P updates.
-- [pear-expo-hello-world](https://github.com/holepunchto/pear-expo-hello-world) - Pear + Expo (React Native) starter.
-- [filesharing-react-app-example](https://github.com/holepunchto/filesharing-react-app-example) - File-sharing Pear app built with React.
-- [examples-p2p-desktop](https://github.com/pearopen/examples-p2p-desktop) - Examples of P2P apps running in a desktop environment.
-- [examples-p2p-cli](https://github.com/pearopen/examples-p2p-cli) - Examples of P2P apps running in the terminal.
-- [pear-appling](https://github.com/holepunchto/pear-appling) - Template repository for creating Pear applings (native shells for Pear apps).
-
 
 ## Contributing
 
