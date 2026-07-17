@@ -4,30 +4,53 @@
 
 **Pear** is an installable P2P runtime, development & deployment platform. Build, share, and extend unstoppable, zero-infrastructure apps for desktop, terminal, and mobile. **Bare** is the small, modular JavaScript runtime underneath it — designed for embedding and for running the same code on desktop and mobile.
 
-📚 Official 
-- Docs: [docs.pears.com](https://docs.pears.com/)
+📚 Official Resources
+- [Pears.com](https://pears.com) - Official site.
+- [Documentation](https://docs.pears.com/) - Guides, API reference, and module lists.
 - [Showcases](https://pears.com/?section=showcases)
+- [GitHub](https://github.com/holepunchto) - All official repositories.
+- [News](https://pears.com/news/) - Official ecosystem news, including the [Pear Evolution](https://pears.com/news/pear-evolution/) announcement (Pear becoming an embeddable runtime library).
+- [Keet.io](https://keet.io) - The flagship P2P app built on Pear.
+
 
 ## Contents
 
-- [Apps Built on Pear](#apps-built-on-pear)
+- [Community Projects and apps](#community-projects-and-apps)
 - [Core Runtime](#core-runtime)
 - [Building Blocks (Hyper* stack)](#building-blocks-hyper-stack)
 - [Bare Modules](#bare-modules)
 - [Native Embedding](#native-embedding)
 - [Developer Tools & Utilities](#developer-tools--utilities)
 - [Examples, Templates & Learning](#examples-templates--learning)
-- [Community Projects](#community-projects)
-- [Resources](#resources)
 
-## Apps Built on Pear
+## Community Projects and apps
 
-- [Keet](https://keet.io) - Peer-to-peer chat and video calls, by Holepunch. The flagship Pear app (desktop and mobile). *(closed source)*
+Projects from the wider ecosystem. Add yours via PR!
+
+- [Holesail](https://github.com/holesail/holesail) - P2P network tunneling and reverse proxy software that supports both TCP and UDP protocols.
+- [Kiwi](https://github.com/nexhero/Kiwi) - HTTP server built on the Bare runtime using the Holesail library.
+- [PearDriveCLI](https://github.com/peardrive/PearDriveCLI) - CLI for PearDrive P2P file sync.
+- [HiveRelay](https://github.com/bigdestiny2/P2P-Hiverelay) - Core3 blind relay infrastructure for Pear/Holepunch apps, packaged as Blindspark for home servers and operated as a live release-gated fleet.
+- [pear-draw](https://github.com/stickyburn/pear-draw) - A fully P2P canvas, focused on UX.
+- [pear-up](https://github.com/BobbyNooby/pear-up) - A simple P2P Omegle clone running on Pear (Talk to strangers)
+- [pearpaste](https://github.com/bigdestiny2/pearpaste) - End-to-end encrypted note and clipboard sync over Pear/Holepunch.
+- [swarmnero](https://github.com/grahamonero/swarmnero_pub) - P2P social site with XMR support built with Pear and Holepunch.
+- [BareOS](https://bare-os.live/) - 
+- [PearDoc](https://peardock.boats/) - PearDock is a peer-to-peer ops console for Docker on HyperDHT. Connect with a public key, then run containers, stacks, terminals, and tunnels over Noise-encrypted RPC.
+- [PearDrop](https://github.com/peardrive/Peardrop) - Simple elegent P2P file sharing
+- [PearBrowser](https://github.com/bigdestiny2/pearbrowser-desktop) - A local-first peer-to-peer browser, app store, search engine, naming layer, Nostr bridge, and site publisher for macOS, Windows, and Linux, built on the Pear Runtime.
+- [PeerCord](https://git.churchofmalware.org/mastercodeon/Peercord) - A fully decentralized, peer-to-peer Discord clone powered by Pear Runtime and Hyperswarm.
+- [Mirall](https://github.com/ok/mirall-app) - Secure large file transfer. No cloud. No middleman. 
+
+### Not-actively developed
+Recent commit older than 1 year
+
+- [netpaste](https://github.com/holepunchto/netpaste) - Copy and paste over the DHT.
+- [pear-radio](https://github.com/holepunchto/pear-radio) - Peer-to-peer music streamer.
+- [hyperssh](https://github.com/holepunchto/hyperssh) - Run SSH over Hyperswarm.
 - [hypershell](https://github.com/holepunchto/hypershell) - Spawn shells anywhere. Fully peer-to-peer, authenticated, and end-to-end encrypted.
 - [hyperbeam](https://github.com/holepunchto/hyperbeam) - A 1-1 end-to-end encrypted internet pipe powered by Hyperswarm.
-- [hyperssh](https://github.com/holepunchto/hyperssh) - Run SSH over Hyperswarm.
-- [pear-radio](https://github.com/holepunchto/pear-radio) - Peer-to-peer music streamer.
-- [netpaste](https://github.com/holepunchto/netpaste) - Copy and paste over the DHT.
+- [doodlepunch](https://github.com/lucvalsal/doodlepunch) - Multiplayer P2P drawing and guessing game made with Pear.
 
 ## Core Runtime
 
@@ -35,8 +58,6 @@
 - [bare](https://github.com/holepunchto/bare) - Small and modular JavaScript runtime for desktop and mobile.
 - [bare-runtime](https://github.com/holepunchto/bare-runtime) - Prebuilt Bare binaries for macOS, iOS, Linux, Android, and Windows.
 - [bare-kit](https://github.com/holepunchto/bare-kit) - Bare for native application development (iOS/Android).
-- [pear-run](https://github.com/holepunchto/pear-run) - Run a Pear app from another app, P2P, with a `pear://` link.
-- [pear-appling](https://github.com/holepunchto/pear-appling) - Template repository for creating Pear applings (native shells for Pear apps).
 
 ## Building Blocks (Hyper* stack)
 
@@ -128,30 +149,10 @@ Low-level engines and glue for embedding JavaScript anywhere.
 - [hello-pear-electron](https://github.com/holepunchto/hello-pear-electron) - Embedding the Pear runtime into an Electron desktop app with P2P updates.
 - [pear-expo-hello-world](https://github.com/holepunchto/pear-expo-hello-world) - Pear + Expo (React Native) starter.
 - [filesharing-react-app-example](https://github.com/holepunchto/filesharing-react-app-example) - File-sharing Pear app built with React.
-
-## Community Projects
-
-Projects from the wider ecosystem. Add yours via PR!
-
-- [pearbrowser-desktop](https://github.com/bigdestiny2/pearbrowser-desktop) - Browser for the peer-to-peer web; browse `hyper://` and `pear://` on macOS/Windows/Linux.
 - [examples-p2p-desktop](https://github.com/pearopen/examples-p2p-desktop) - Examples of P2P apps running in a desktop environment.
 - [examples-p2p-cli](https://github.com/pearopen/examples-p2p-cli) - Examples of P2P apps running in the terminal.
-- [Kiwi](https://github.com/nexhero/Kiwi) - HTTP server built on the Bare runtime using the Holesail library.
-- [PearDriveCLI](https://github.com/peardrive/PearDriveCLI) - CLI for PearDrive P2P file sync.
-- [P2P-Hiverelay](https://github.com/bigdestiny2/P2P-Hiverelay) - Always-on P2P relay infrastructure for the Pear/Hyperswarm ecosystem.
-- [pear-draw](https://github.com/stickyburn/pear-draw) - A fully P2P canvas, focused on UX.
-- [pear-up](https://github.com/BobbyNooby/pear-up) - A simple P2P Omegle clone running on Pear.
-- [doodlepunch](https://github.com/lucvalsal/doodlepunch) - Multiplayer P2P drawing and guessing game made with Pear.
-- [pearpaste](https://github.com/bigdestiny2/pearpaste) - End-to-end encrypted note and clipboard sync over Pear/Holepunch.
-- [swarmnero](https://github.com/grahamonero/swarmnero_pub) - P2P social site with XMR support built with Pear and Holepunch.
+- [pear-appling](https://github.com/holepunchto/pear-appling) - Template repository for creating Pear applings (native shells for Pear apps).
 
-## Resources
-
-- [Pears.com](https://pears.com) - Official site.
-- [Pear Documentation](https://docs.pears.com/) - Guides, API reference, and module lists.
-- [Holepunch on GitHub](https://github.com/holepunchto) - All official repositories.
-- [Pear News](https://pears.com/news/) - Official ecosystem news, including the [Pear Evolution](https://pears.com/news/pear-evolution/) announcement (Pear becoming an embeddable runtime library).
-- [Keet.io](https://keet.io) - The flagship P2P app built on Pear.
 
 ## Contributing
 
